@@ -75,3 +75,8 @@ src/
   data/lessons.ts    8-level deterministic curriculum
   utils/             sound.ts · storage.ts
 ```
+# Techy Games
+
+## Play Techy Chess
+**[▶ Play Live in Browser](https://juttx357-dev.github.io/techy-games/)**
+*(Works on PC, laptop, tablet, and phone — no download needed.)*
