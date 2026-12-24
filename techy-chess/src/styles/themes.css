@@ -1,0 +1,25 @@
+/* Board colour themes — live-switched via data-board-theme, never resets a match. */
+[data-board-theme="green"] {
+  --sq-light: #eeeed2;
+  --sq-dark: #769656;
+  --sq-last: rgba(205, 210, 106, 0.55);
+  --sq-check: radial-gradient(circle, rgba(214, 48, 32, 0.55) 0%, rgba(214, 48, 32, 0.18) 62%, transparent 78%);
+  --coord-on-light: #769656;
+  --coord-on-dark: #eeeed2;
+}
+[data-board-theme="mono"] {
+  --sq-light: #f0f1f3;
+  --sq-dark: #4b4e54;
+  --sq-last: rgba(214, 178, 94, 0.5);
+  --sq-check: radial-gradient(circle, rgba(214, 48, 32, 0.55) 0%, rgba(214, 48, 32, 0.18) 62%, transparent 78%);
+  --coord-on-light: #4b4e54;
+  --coord-on-dark: #f0f1f3;
+}
+[data-board-theme="brown"] {
+  --sq-light: #f0d9b5;
+  --sq-dark: #b58863;
+  --sq-last: rgba(212, 196, 116, 0.55);
+  --sq-check: radial-gradient(circle, rgba(214, 48, 32, 0.5) 0%, rgba(214, 48, 32, 0.16) 62%, transparent 78%);
+  --coord-on-light: #b58863;
+  --coord-on-dark: #f0d9b5;
+}

@@ -1,0 +1,170 @@
+.board {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.06),
+    0 18px 44px rgba(0, 0, 0, 0.14);
+  touch-action: none;
+  user-select: none;
+  background: var(--sq-light, #eeeed2);
+}
+
+.square {
+  position: relative;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.square:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 3px var(--ink);
+  z-index: 3;
+}
+
+.light {
+  background: var(--sq-light, #eeeed2);
+}
+
+.dark {
+  background: var(--sq-dark, #769656);
+}
+
+.lastMove {
+  position: absolute;
+  inset: 0;
+  background: var(--sq-last, rgba(205, 210, 106, 0.55));
+  pointer-events: none;
+}
+
+.highlight {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 213, 79, 0.38);
+  pointer-events: none;
+}
+
+.check {
+  position: absolute;
+  inset: 0;
+  background: var(--sq-check);
+  pointer-events: none;
+}
+
+.selectedRing {
+  position: absolute;
+  inset: 0;
+  box-shadow:
+    inset 0 0 0 3px rgba(255, 255, 255, 0.75),
+    inset 0 0 0 5px rgba(29, 29, 31, 0.35);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.pieceWrap {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.dragOrigin {
+  opacity: 0.25;
+}
+
+.dot {
+  position: absolute;
+  width: 28%;
+  height: 28%;
+  border-radius: 50%;
+  background: rgba(20, 24, 28, 0.24);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.ring {
+  position: absolute;
+  inset: 2%;
+  border-radius: 50%;
+  border: 5px solid rgba(20, 24, 28, 0.34);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.coord {
+  position: absolute;
+  font-size: clamp(9px, 1.9vmin, 12px);
+  font-weight: 650;
+  line-height: 1;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.coordRank {
+  top: 3px;
+  left: 4px;
+}
+
+.coordFile {
+  bottom: 3px;
+  right: 4px;
+}
+
+.coordOnLight {
+  color: var(--coord-on-light, #769656);
+}
+
+.coordOnDark {
+  color: var(--coord-on-dark, #eeeed2);
+}
+
+.ghost {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+  transform: translate(-50%, -50%) scale(1.06);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  filter: drop-shadow(0 10px 16px rgba(0, 0, 0, 0.3));
+}
+
+.shake {
+  animation: shake 260ms var(--ease-out);
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); }
+  75% { transform: translateX(-2px); }
+  100% { transform: translateX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shake {
+    animation: none;
+  }
+  .ghost {
+    transform: translate(-50%, -50%);
+  }
+}
