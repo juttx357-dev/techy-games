@@ -16,6 +16,19 @@ npm install
 npm run dev
 ```
 
+### Techy. 2048 — Precision Edition
+A calm tactile 2048: Classic on 3×3/4×4/5×5 with auto-save and per-size bests, a global UTC
+Daily Challenge (same seeded board worldwide, one official attempt a day), and a 5-drill
+Strategy Guide & Trainer (corner locking, snake pattern, chain merges).
+
+- **Play online:** https://YOUR-USERNAME.github.io/techy-games/techy-2048/
+- **Download free:** click the green **Code** button at the top of this repo → **Download ZIP**, then open the `techy-2048` folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
 ## Downloading any game here (free, no account needed)
 
 1. Open this repository on GitHub.

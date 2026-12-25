@@ -29,11 +29,17 @@ jobs:
         run: |
           npm ci
           npm run build
-      - name: Assemble site (landing page + game)
+      - name: Build Techy. 2048
+        working-directory: techy-2048
         run: |
-          mkdir -p _site/techy-chess
+          npm ci
+          npm run build
+      - name: Assemble site (landing page + games)
+        run: |
+          mkdir -p _site/techy-chess _site/techy-2048
           cp index.html _site/index.html
           cp -r techy-chess/dist/. _site/techy-chess/
+          cp -r techy-2048/dist/. _site/techy-2048/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
