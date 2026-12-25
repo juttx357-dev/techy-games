@@ -1,0 +1,49 @@
+/* Board palettes per theme — matte, low-saturation, legible ink on every tile. */
+[data-board-theme="ivory"] {
+  --board-bg: #ede3d0;
+  --cell-bg: #dccdb4;
+  --t2: #fbf6ec; --t2-text: #776b57;
+  --t4: #f3e7cf; --t4-text: #776b57;
+  --t8: #efc08a; --t8-text: #5c4a2f;
+  --t16: #e9a86b; --t16-text: #fff8ee;
+  --t32: #e08e5c; --t32-text: #fff8ee;
+  --t64: #d97b4f; --t64-text: #fff8ee;
+  --t128: #e3c878; --t128-text: #4a3f22;
+  --t256: #ddbe5a; --t256-text: #4a3f22;
+  --t512: #c9a84c; --t512-text: #fff8ee;
+  --t1024: #b08d3e; --t1024-text: #fff8ee;
+  --t2048: #9a7b34; --t2048-text: #fff8ee;
+  --tsuper: #6b5b43; --tsuper-text: #fff8ee;
+}
+[data-board-theme="slate"] {
+  --board-bg: #d8dee6;
+  --cell-bg: #bfc9d6;
+  --t2: #f4f7fa; --t2-text: #52606e;
+  --t4: #e6edf3; --t4-text: #52606e;
+  --t8: #afc3d9; --t8-text: #33475b;
+  --t16: #8fa9c4; --t16-text: #f4f7fa;
+  --t32: #6e8caf; --t32-text: #f4f7fa;
+  --t64: #57779f; --t64-text: #f4f7fa;
+  --t128: #9fb4c7; --t128-text: #2e4152;
+  --t256: #84a3be; --t256-text: #f4f7fa;
+  --t512: #6888a9; --t512-text: #f4f7fa;
+  --t1024: #54728f; --t1024-text: #f4f7fa;
+  --t2048: #3e5a75; --t2048-text: #f4f7fa;
+  --tsuper: #2c4359; --tsuper-text: #f4f7fa;
+}
+[data-board-theme="sage"] {
+  --board-bg: #dee4d3;
+  --cell-bg: #c6d2b4;
+  --t2: #f6f9ef; --t2-text: #5a6650;
+  --t4: #eaf0dd; --t4-text: #5a6650;
+  --t8: #c3d4a6; --t8-text: #42503a;
+  --t16: #a9c08c; --t16-text: #f6f9ef;
+  --t32: #8fad72; --t32-text: #f6f9ef;
+  --t64: #74945c; --t64-text: #f6f9ef;
+  --t128: #d3dcb4; --t128-text: #3f4c33;
+  --t256: #bccb97; --t256-text: #3f4c33;
+  --t512: #9db877; --t512-text: #f6f9ef;
+  --t1024: #7fa05d; --t1024-text: #f6f9ef;
+  --t2048: #64844a; --t2048-text: #f6f9ef;
+  --tsuper: #47613a; --tsuper-text: #f6f9ef;
+}

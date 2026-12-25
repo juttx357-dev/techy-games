@@ -1,0 +1,26 @@
+{
+  "name": "techy-2048",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Techy. 2048 — Precision Edition. A calm tactile 2048 puzzle with Classic 3×3/4×4/5×5, a global UTC Daily Challenge, and a strategy trainer.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "verify": "esbuild scripts/verify.ts --bundle --format=esm --platform=node --outfile=scripts/.verify-out.mjs && node scripts/.verify-out.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.7"
+  }
+}
