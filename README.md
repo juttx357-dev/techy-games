@@ -1,4 +1,4 @@
-# Techy. Games
+# Techy Games
 
 Free games made with AI — play them online in your browser, or download the full source code for free.
 
@@ -8,7 +8,7 @@ Free games made with AI — play them online in your browser, or download the fu
 A calm chess game: pass-and-play with a friend or play a 4-level robot, real chess clocks
 (Bullet / Blitz / Rapid / Classical), and an 8-level Guide & Trainer for learning.
 
-- **Play online:** https://YOUR-USERNAME.github.io/techy-games/techy-chess/
+- **Play online:** https://juttx357-dev.github.io/techy-games/techy-chess/
 - **Download free:** click the green **Code** button at the top of this repo → **Download ZIP**, then open the `techy-chess` folder and run:
 
 ```bash
@@ -21,7 +21,7 @@ A calm tactile 2048: Classic on 3×3/4×4/5×5 with auto-save and per-size bests
 Daily Challenge (same seeded board worldwide, one official attempt a day), and a 5-drill
 Strategy Guide & Trainer (corner locking, snake pattern, chain merges).
 
-- **Play online:** https://YOUR-USERNAME.github.io/techy-games/techy-2048/
+- **Play online:** https://juttx357-dev.github.io/techy-games/techy-2048/
 - **Download free:** click the green **Code** button at the top of this repo → **Download ZIP**, then open the `techy-2048` folder and run:
 
 ```bash
