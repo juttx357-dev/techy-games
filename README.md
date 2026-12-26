@@ -29,6 +29,19 @@ npm install
 npm run dev
 ```
 
+### Techy. WordMorph
+A calm word ladder: morph one four-letter word into another by changing exactly one letter per rung
+(COLD → CORD → CARD → WARD → WARM). Endless unique Easy/Medium/Hard levels, a global UTC Daily Morph
+with one locked attempt a day, and a 4-lesson Guide & Trainer. 100% offline built-in dictionary.
+
+- **Play online:** https://juttx357-dev.github.io/techy-games/techy-wordmorph/
+- **Download free:** click the green **Code** button at the top of this repo → **Download ZIP**, then open the `techy-wordmorph` folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
 ## Downloading any game here (free, no account needed)
 
 1. Open this repository on GitHub.

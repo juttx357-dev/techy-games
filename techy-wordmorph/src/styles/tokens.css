@@ -1,0 +1,32 @@
+:root {
+  --canvas: #f5f5f7;
+  --canvas-raised: #fafafc;
+  --ink: #1d1d1f;
+  --ink-secondary: #6e6e73;
+  --ink-tertiary: #737378;
+  --hairline: rgba(0, 0, 0, 0.08);
+  --good: #2f7d4f;
+  --good-soft: rgba(47, 125, 79, 0.12);
+  --warn: #b3402e;
+  --warn-soft: rgba(215, 72, 48, 0.14);
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-bg-strong: rgba(255, 255, 255, 0.86);
+  --glass-blur: blur(18px) saturate(180%);
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --glass-hairline: rgba(0, 0, 0, 0.07);
+  --glass-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 12px 32px rgba(0,0,0,0.08);
+  --glass-shadow-lift: 0 1px 2px rgba(0,0,0,0.04), 0 18px 44px rgba(0,0,0,0.12);
+  --radius-card: 22px;
+  --radius-panel: 18px;
+  --radius-button: 999px;
+  --radius-small: 12px;
+  --radius-tile: 12px;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --accent: #b07a3f;
+  --accent-strong: #8f5f27;
+  --accent-soft: rgba(176, 122, 63, 0.16);
+  --tile-bg: #fffdf7;
+  --tile-changed-bg: #f3ddba;
+  --tile-changed-ink: #6b4a1f;
+}

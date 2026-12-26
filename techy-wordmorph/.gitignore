@@ -1,0 +1,6 @@
+node_modules
+dist
+dist-ssr
+scripts/.verify-out.mjs
+*.local
+.DS_Store
