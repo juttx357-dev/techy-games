@@ -1,0 +1,26 @@
+{
+  "name": "techy-ultimate-ttt",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Techy. Tic-Tac-Toe — the timeless 3x3 duel with local PvP, a 4-level Web Worker robot with natural thinking pace, and a 5-drill guide & trainer. Hash-routed, GitHub Pages ready.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "verify": "esbuild scripts/verify.ts --bundle --format=esm --platform=node --outfile=scripts/.verify-out.mjs && node scripts/.verify-out.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.7"
+  }
+}

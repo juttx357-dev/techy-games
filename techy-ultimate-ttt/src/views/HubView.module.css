@@ -1,0 +1,22 @@
+.page{width:min(920px,calc(100% - 32px));margin:0 auto;padding:56px 0 84px;display:flex;flex-direction:column;gap:28px}
+.hero{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-strong)}
+.title{margin:0;font-size:clamp(32px,5.2vw,52px);line-height:1.08;letter-spacing:-.02em;font-weight:750}
+.subtitle{margin:0;max-width:580px;font-size:16px;line-height:1.55;color:var(--ink-secondary)}
+.demo{display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px);gap:3px;padding:6px;border-radius:16px;background:rgba(29,29,31,.14);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow);margin-top:4px}
+.demoCell{display:flex;align-items:center;justify-content:center;background:var(--cell-bg);border-radius:8px}
+.demoX{width:62%;height:62%;stroke:var(--mark-x)}
+.demoO{width:62%;height:62%;stroke:var(--mark-o)}
+.pills{display:flex;gap:12px;width:min(560px,100%);margin:0 auto}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{border-radius:var(--radius-card);background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow);padding:26px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;transition:transform 200ms var(--ease-out),box-shadow 200ms var(--ease-out)}
+.card:hover{transform:translateY(-3px);box-shadow:var(--glass-shadow-lift)}
+.cardIcon{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent-strong)}
+.cardTitle{margin:4px 0 0;font-size:21px;font-weight:700;letter-spacing:-.01em}
+.cardText{margin:0 0 8px;font-size:14.5px;line-height:1.55;color:var(--ink-secondary);flex:1}
+.how{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 24px;width:min(820px,100%);margin:0 auto}
+.howItem{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:1.5;color:var(--ink-secondary)}
+.howItem svg{flex:none;margin-top:2px;color:var(--accent-strong)}
+.howItem strong{color:var(--ink)}
+@media (max-width:700px){.cards{grid-template-columns:1fr}.how{grid-template-columns:1fr}}
+@media (max-width:640px){.page{padding-top:36px}}

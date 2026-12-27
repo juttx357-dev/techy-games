@@ -42,6 +42,19 @@ npm install
 npm run dev
 ```
 
+### Techy. Tic-Tac-Toe
+The timeless 3×3 duel: centre control, blocks, and forks against a friend or a 4-level Web Worker
+robot (Beginner → Master) that pauses to think before each move. Exact undo, auto-save,
+persistent scoreboards, and a 5-drill Guide & Trainer.
+
+- **Play online:** https://juttx357-dev.github.io/techy-games/techy-ultimate-ttt/
+- **Download free:** click the green **Code** button at the top of this repo → **Download ZIP**, then open the `techy-ultimate-ttt` folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
 ## Downloading any game here (free, no account needed)
 
 1. Open this repository on GitHub.
