@@ -1,0 +1,27 @@
+.viewport{--cell-size:38px;width:100%;max-width:100%;max-height:min(72vh,640px);overflow:auto;border-radius:var(--radius-panel);background:rgba(29,29,31,.05);border:1px solid var(--glass-hairline);-webkit-overflow-scrolling:touch}
+.grid{display:grid;gap:4px;width:max-content;min-width:100%;padding:12px;margin-inline:auto}
+.cellBtn{width:var(--cell-size);height:var(--cell-size);border-radius:9px;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;touch-action:manipulation;transition:transform 130ms var(--ease-out),background 150ms var(--ease-out),box-shadow 150ms var(--ease-out);animation:cellIn 180ms var(--ease-out) both}
+.cellBtn:active:not(:disabled){transform:scale(.94)}
+.cellBtn:disabled{cursor:default}
+.cellBtn:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.hidden{background:var(--tile-raised);border:1px solid var(--tile-raised-edge);box-shadow:0 2px 0 var(--tile-raised-edge),0 1px 3px rgba(0,0,0,.06)}
+.hidden:hover:not(:disabled){background:var(--canvas-raised);transform:translateY(-1px)}
+.revealed{background:var(--tile-recessed);border:1px solid rgba(0,0,0,.04);box-shadow:inset 0 1px 3px rgba(0,0,0,.07);cursor:default}
+.exploded{background:var(--warn-soft);border-color:rgba(179,64,46,.35)}
+.hinted{box-shadow:inset 0 0 0 2px var(--board-ring, var(--accent-strong));outline:2px solid var(--accent-strong);outline-offset:-1px}
+.number{font-size:17px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;animation:popIn 160ms var(--ease-out) both}
+.num1{color:var(--num-1)}
+.num2{color:var(--num-2)}
+.num3{color:var(--num-3)}
+.num4{color:var(--num-4)}
+.num5{color:var(--num-5)}
+.num6{color:var(--num-6)}
+.num7{color:var(--num-7)}
+.num8{color:var(--num-8)}
+.flagIcon{color:var(--flag-color)}
+.wrongFlagIcon{color:var(--warn);opacity:.55}
+.mineIcon{color:var(--mine-color)}
+.exploded .mineIcon{color:var(--warn)}
+@keyframes cellIn{from{transform:scale(.92)}to{transform:scale(1)}}
+@keyframes popIn{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+@media (max-width:560px){.viewport{--cell-size:32px}.cellBtn{border-radius:8px}.number{font-size:15px}}

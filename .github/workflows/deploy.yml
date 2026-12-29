@@ -44,14 +44,20 @@ jobs:
         run: |
           npm ci
           npm run build
+      - name: Build Techy. Mines
+        working-directory: techy-mines
+        run: |
+          npm ci
+          npm run build
       - name: Assemble site (landing page + games)
         run: |
-          mkdir -p _site/techy-chess _site/techy-2048 _site/techy-wordmorph _site/techy-ultimate-ttt
+          mkdir -p _site/techy-chess _site/techy-2048 _site/techy-wordmorph _site/techy-ultimate-ttt _site/techy-mines
           cp index.html _site/index.html
           cp -r techy-chess/dist/. _site/techy-chess/
           cp -r techy-2048/dist/. _site/techy-2048/
           cp -r techy-wordmorph/dist/. _site/techy-wordmorph/
           cp -r techy-ultimate-ttt/dist/. _site/techy-ultimate-ttt/
+          cp -r techy-mines/dist/. _site/techy-mines/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

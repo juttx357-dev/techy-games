@@ -55,6 +55,20 @@ npm install
 npm run dev
 ```
 
+### Techy. Mines
+Zero-guess logic Minesweeper: mines are placed after your first click and every board is proven
+solvable by a blind deduction solver (single clues, subsets, global mine count) before it is dealt.
+Classic Easy/Medium/Hard with per-difficulty Best Times, a global UTC Daily Board with one locked
+official attempt a day, and a 5-drill pattern trainer (1–1, 1–2–1, corners, chording).
+
+- **Play online:** https://juttx357-dev.github.io/techy-games/techy-mines/
+- **Download free:** click the green **Code** button at the top of this repo → **Download ZIP**, then open the `techy-mines` folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
 ## Downloading any game here (free, no account needed)
 
 1. Open this repository on GitHub.
