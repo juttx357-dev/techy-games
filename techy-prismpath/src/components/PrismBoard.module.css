@@ -1,0 +1,42 @@
+.boardWrap{width:min(100%,540px);aspect-ratio:1/1;margin-inline:auto;padding:10px;background:rgba(29,29,31,.1);border:1px solid var(--glass-border);border-radius:20px;box-shadow:var(--glass-shadow)}
+.gridWrap{position:relative;width:100%;height:100%}
+.grid{position:absolute;inset:0;display:grid;gap:0;padding:0}
+.tileWrap{position:relative;display:flex;align-items:center;justify-content:center;border-radius:6px;overflow:hidden;min-width:0;min-height:0;cursor:pointer;touch-action:manipulation;padding:0}
+.tileBase{background:var(--cell-bg);border:1px solid var(--glass-hairline);box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
+.tileBtn{border:1px solid var(--glass-hairline);background:var(--cell-bg);cursor:pointer;touch-action:manipulation;box-shadow:0 1px 3px rgba(0,0,0,.07),inset 0 1px 0 rgba(255,255,255,.85);transition:transform 150ms var(--ease-out),box-shadow 150ms var(--ease-out)}
+.tileBtn:hover:not(:disabled){transform:translateY(-1px);box-shadow:var(--glass-shadow-lift)}
+.tileBtn:active:not(:disabled){transform:scale(.96)}
+.tileBtn:disabled{cursor:default}
+.tileWrap:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.tileLocked{background:var(--cell-empty)}
+.mirrorTile{color:var(--ink-secondary)}
+.mirrorTile svg{width:78%;height:78%;stroke:var(--ink-secondary)}
+.mirrorSpin{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transition:transform 180ms var(--ease-out)}
+.pivotDot{position:absolute;right:6%;bottom:6%;border-radius:50%;z-index:2}
+.pivotFree{width:11%;height:11%;min-width:7px;min-height:7px;background:var(--accent-strong);box-shadow:0 0 0 2px rgba(255,255,255,.8)}
+.pivotLocked{width:8%;height:8%;min-width:5px;min-height:5px;background:#9a9aa2;border:1px solid var(--ink-secondary);box-shadow:0 0 0 1px rgba(255,255,255,.6)}
+.emitterHousing{display:flex;align-items:center;justify-content:center;width:56%;height:56%;border-radius:50%;color:#fff;box-shadow:0 1px 3px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.35)}
+.emitterHousing svg{width:62%;height:62%}
+.emitter-amber .emitterHousing{background:#d97706;border-radius:50%}
+.emitter-sky .emitterHousing{background:#0284c7;border-radius:28%}
+.emitter-rose .emitterHousing{background:#e11d48;border-radius:14%}
+.targetTile{color:#a39a86}
+.targetTile .gemIcon{width:56%;height:56%}
+.targetLit{color:#fff}
+.target-amber{background:#fef3c7;color:#92400e}
+.target-sky{background:#e0f2fe;color:#075985}
+.target-rose{background:#ffe4e6;color:#9f1239}
+.target-any{background:var(--accent-soft);color:var(--accent-strong)}
+.litCheck{position:absolute;top:4%;right:4%;width:26%;height:26%;min-width:14px;min-height:14px;border-radius:50%;background:var(--good);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.litCheck svg{width:72%;height:72%}
+.filter-amber .filterPane{background:rgba(217,119,6,.22);border-color:rgba(217,119,6,.65)}
+.filter-sky .filterPane{background:rgba(2,132,199,.18);border-color:rgba(2,132,199,.6)}
+.filter-rose .filterPane{background:rgba(225,29,72,.16);border-color:rgba(225,29,72,.55)}
+.filterPane{width:68%;height:68%;border-radius:8px;border:2px solid;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+.wallTile{background:var(--cell-empty);border:1px solid rgba(0,0,0,.06);cursor:pointer;touch-action:manipulation}
+.wallTile::after{content:"";width:80%;height:80%;border-radius:6px;background:var(--wall-bg);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 2px rgba(0,0,0,.12)}
+.hinted{outline:2px solid var(--accent-strong);outline-offset:-2px;animation:hintPulse 900ms var(--ease-out) infinite alternate}
+@keyframes hintPulse{from{filter:brightness(1)}to{filter:brightness(1.12)}}
+.shake{animation:shake 300ms var(--ease-out)}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-2px)}55%{transform:translateX(2px)}80%{transform:translateX(-1px)}}
+@media (prefers-reduced-motion:reduce){.mirrorSpin{transition:none}.hinted{animation:none}.shake{animation:none}}

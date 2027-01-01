@@ -1,0 +1,30 @@
+.page{width:min(920px,calc(100% - 32px));margin:0 auto;padding:24px 0 84px;display:flex;flex-direction:column;gap:16px;align-items:center}
+.controlsCard{width:100%;border-radius:var(--radius-card);background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow);padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.segmented{display:inline-flex;gap:8px;flex-wrap:wrap}
+.dailyMeta{margin:0;font-size:13.5px;color:var(--ink-secondary);font-weight:600}
+.levelBar{width:100%;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.levelChip{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:8px 14px;border-radius:var(--radius-button);border:1px solid var(--glass-hairline);background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);box-shadow:0 1px 2px rgba(0,0,0,.04);font-weight:700;font-size:14px;cursor:pointer;transition:transform 160ms var(--ease-out),box-shadow 160ms var(--ease-out),background 160ms var(--ease-out)}
+.levelChip:hover:not(:disabled){transform:translateY(-1px);box-shadow:var(--glass-shadow-lift);background:var(--glass-bg-strong)}
+.levelChip:active:not(:disabled){transform:scale(.96)}
+.levelChip:disabled{opacity:.45;cursor:default}
+.levelCurrent{background:var(--ink);color:#f5f5f7;border-color:rgba(0,0,0,.2)}
+.starIcon{fill:#d97706;color:#d97706}
+.levelLocked{color:var(--ink-tertiary)}
+.pills{display:flex;gap:10px;width:100%}
+.panel{width:100%;border-radius:var(--radius-card);background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow);padding:22px;display:flex;flex-direction:column;gap:16px;align-items:center}
+.panelHead{width:100%;display:flex;flex-direction:column;gap:12px;align-items:center}
+.panelTitle{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:750;letter-spacing:-.01em;text-align:center}
+.confirmBar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;padding:12px 16px;border-radius:var(--radius-panel);background:var(--warn-soft);border:1px solid rgba(179,64,46,.25);font-size:14px;font-weight:650;color:var(--warn);animation:riseIn 220ms var(--ease-out) both}
+.instruction{margin:0;text-align:center;color:var(--ink-secondary);line-height:1.55;font-size:14.5px;max-width:600px}
+.headActions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.message{margin:0;padding:9px 18px;border-radius:var(--radius-button);background:var(--accent-soft);color:var(--accent-strong);font-weight:650;font-size:14px;text-align:center;max-width:94%}
+.boardStage{position:relative;width:100%}
+.gameOver{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:20px;border-radius:20px;background:rgba(255,255,255,.55);backdrop-filter:blur(10px) saturate(160%);-webkit-backdrop-filter:blur(10px) saturate(160%);border:1px solid var(--glass-border);animation:riseIn 380ms var(--ease-out) both}
+.gameOverBadge{display:inline-flex;align-items:center;gap:7px;padding:7px 16px;border-radius:var(--radius-button);background:var(--good);color:#fff;font-size:14px;font-weight:750;letter-spacing:.03em}
+.gameOverTitle{margin:0;font-size:clamp(18px,3.6vw,24px);font-weight:750;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.gameOverText{margin:0;color:var(--ink-secondary);line-height:1.55;font-size:14px;max-width:420px}
+.gameOverActions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:4px}
+.footNote{margin:0;color:var(--ink-tertiary);font-size:13px;text-align:center}
+@keyframes riseIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media (max-width:560px){.page{padding-top:12px}.panel{padding:14px}.controlsCard{justify-content:center;padding:10px 12px}.pills{display:grid;grid-template-columns:1fr 1fr}.panelHead{gap:9px}.instruction{font-size:13.5px}}
+@media (prefers-reduced-motion:reduce){.gameOver{animation:none}}

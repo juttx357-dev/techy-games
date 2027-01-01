@@ -69,6 +69,19 @@ npm install
 npm run dev
 ```
 
+### Techy. PrismPath
+A calm light-beam mirror puzzle: rotate mirrors and splitters to bend amber, sky, and rose beams
+into their matching crystals through walls, filters, and forks. Twelve handcrafted levels with
+brute-force-verified pars and Perfect Par stars, a global UTC Daily Prism, and a 4-drill optics trainer.
+
+- **Play online:** https://juttx357-dev.github.io/techy-games/techy-prismpath/
+- **Download free:** click the green **Code** button at the top of this repo → **Download ZIP**, then open the `techy-prismpath` folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
 ## Downloading any game here (free, no account needed)
 
 1. Open this repository on GitHub.
