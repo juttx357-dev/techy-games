@@ -54,9 +54,14 @@ jobs:
         run: |
           npm ci
           npm run build
+      - name: Build Techy. Gravity Four
+        working-directory: techy-gravity-four
+        run: |
+          npm ci
+          npm run build
       - name: Assemble site (landing page + games)
         run: |
-          mkdir -p _site/techy-chess _site/techy-2048 _site/techy-wordmorph _site/techy-ultimate-ttt _site/techy-mines _site/techy-prismpath
+          mkdir -p _site/techy-chess _site/techy-2048 _site/techy-wordmorph _site/techy-ultimate-ttt _site/techy-mines _site/techy-prismpath _site/techy-gravity-four
           cp index.html _site/index.html
           cp -r techy-chess/dist/. _site/techy-chess/
           cp -r techy-2048/dist/. _site/techy-2048/
@@ -64,6 +69,7 @@ jobs:
           cp -r techy-ultimate-ttt/dist/. _site/techy-ultimate-ttt/
           cp -r techy-mines/dist/. _site/techy-mines/
           cp -r techy-prismpath/dist/. _site/techy-prismpath/
+          cp -r techy-gravity-four/dist/. _site/techy-gravity-four/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

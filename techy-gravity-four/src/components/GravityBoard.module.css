@@ -1,0 +1,35 @@
+.board{width:min(100%,560px);margin-inline:auto}
+.ghostRow{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;padding:0 10px;margin-bottom:2px;height:38px}
+.ghostSlot{display:flex;align-items:center;justify-content:center}
+.ghostDisc{width:34px;height:34px;border-radius:50%;position:relative;opacity:.9;box-shadow:inset 0 2px 3px rgba(255,255,255,.5),inset 0 -3px 5px rgba(0,0,0,.14);animation:ghostIn 160ms var(--ease-out) both}
+.ghostP1{background:var(--ghost-p1)}
+.ghostP2{background:var(--ghost-p2)}
+.discRingMini{position:absolute;inset:8px;border-radius:50%;border:2px solid rgba(255,255,255,.85)}
+@keyframes ghostIn{from{opacity:0;transform:translateY(-6px) scale(.9)}to{opacity:.9;transform:translateY(0) scale(1)}}
+.frame{border-radius:20px;background:rgba(29,29,31,.12);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow);padding:clamp(8px,1.8vw,14px)}
+.grid{display:grid;gap:6px}
+.cellBtn{position:relative;aspect-ratio:1/1;border:0;background:transparent;padding:0;cursor:pointer;touch-action:manipulation;min-width:0;min-height:0;border-radius:50%}
+.cellBtn:hover:not(:disabled) .hole{background:var(--canvas-raised)}
+.cellBtn:active:not(:disabled){transform:scale(.97)}
+.cellBtn:disabled{cursor:default}
+.cellBtn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.hole{position:absolute;inset:0;border-radius:50%;background:var(--hole-bg);border:1px solid var(--hole-ring);box-shadow:inset 0 2px 5px rgba(0,0,0,.12)}
+.disc{position:absolute;inset:4%;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 2px 4px rgba(255,255,255,.55),inset 0 -4px 7px rgba(0,0,0,.16),0 1px 3px rgba(0,0,0,.14)}
+.discP1{background:var(--p1)}
+.discP2{background:var(--p2)}
+.discSheen{position:absolute;top:14%;left:16%;width:34%;height:24%;border-radius:50%;background:rgba(255,255,255,.5);transform:rotate(-18deg)}
+.discRing{position:absolute;inset:19%;border-radius:50%;border:2.5px solid rgba(255,255,255,.88)}
+.discLast{box-shadow:inset 0 2px 4px rgba(255,255,255,.55),inset 0 -4px 7px rgba(0,0,0,.16),0 0 0 2px var(--canvas),0 0 0 4px var(--accent-strong)}
+.discWin{animation:winPulse 900ms var(--ease-out) infinite alternate;box-shadow:inset 0 2px 4px rgba(255,255,255,.6),inset 0 -4px 7px rgba(0,0,0,.16),0 0 0 2.5px var(--good)}
+@keyframes winPulse{from{filter:brightness(1)}to{filter:brightness(1.18)}}
+.discDropping{animation-name:discDrop;animation-timing-function:cubic-bezier(.5,.05,.8,.4);animation-fill-mode:both}
+@keyframes discDrop{from{transform:translateY(calc(var(--drop-from, 5) * -108%))}to{transform:translateY(0)}}
+.chevronRow{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:8px}
+.chevronBtn{display:flex;align-items:center;justify-content:center;height:34px;border-radius:10px;border:1px solid transparent;background:transparent;color:transparent;cursor:pointer;touch-action:manipulation;transition:transform 140ms var(--ease-out),background 140ms var(--ease-out),color 140ms var(--ease-out)}
+.chevronBtn:disabled{cursor:default}
+.chevronOn{color:var(--accent-strong);background:var(--glass-bg);border-color:var(--glass-hairline);box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.chevronOn:hover:not(:disabled){transform:translateY(1px);background:var(--glass-bg-strong)}
+.chevronOn:active:not(:disabled){transform:scale(.94)}
+.chevronBtn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (max-width:520px){.ghostDisc{width:28px;height:28px}.grid{gap:4px}.ghostRow{padding:0 4px;height:32px}}
+@media (prefers-reduced-motion:reduce){.discDropping{animation:none}.ghostDisc{animation:none}.discWin{animation:none}}

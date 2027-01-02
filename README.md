@@ -82,6 +82,20 @@ npm install
 npm run dev
 ```
 
+### Techy. Gravity Four
+Connect 4 with an optional Pop Out twist: drop discs to build four-in-a-row, or pull your own bottom
+disc so the whole column falls — the mover wins simultaneous fours, and threefold repetition draws.
+Classic & Pop Out variants, Local PvP or a 4-level Web Worker robot (Beginner → Master), exact undo,
+auto-save, per-variant scoreboards, full keyboard play, and a 5-drill Guide & Trainer.
+
+- **Play online:** https://juttx357-dev.github.io/techy-games/techy-gravity-four/
+- **Download free:** click the green **Code** button at the top of this repo → **Download ZIP**, then open the `techy-gravity-four` folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
 ## Downloading any game here (free, no account needed)
 
 1. Open this repository on GitHub.
